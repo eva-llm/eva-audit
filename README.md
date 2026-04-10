@@ -6,7 +6,7 @@
 
 ## 🚧 Project Status: Research & Development
 
-`eva-audit` is currently in the active R&D phase. We are focused on building specialized automated auditing tools for LLM-based systems, specifically targeting AI regulators compliance and enterprise-grade security.
+`eva-audit` is frozen currently, until **Enterprise Necessity**.
 
 ### 💡 Industry Recommendation
 
