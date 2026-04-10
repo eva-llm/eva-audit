@@ -4,7 +4,7 @@
 
 ---
 
-## 🚧 Project Status: Research & Development
+## 🚧 Project Status
 
 `eva-audit` is frozen currently, until **Enterprise Necessity**.
 
