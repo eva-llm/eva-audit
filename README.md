@@ -10,7 +10,7 @@
 
 ### 💡 Industry Recommendation
 
-For **production-grade** security, quality evaluation, and immediate red-teaming needs, we officially recommend using **[Promptfoo](https://www.promptfoo.dev/docs/red-team/quickstart)**, which is the de facto industry standard for LLM evaluation and red-teaming.
+For **production-grade** security and red-teaming needs, we officially recommend using **[Promptfoo](https://www.promptfoo.dev/docs/red-team/quickstart)**, which is the de facto industry standard in LLM red-teaming.
 
 ---
 
